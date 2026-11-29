@@ -1,0 +1,1643 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>NIGHTSHIFT GARAGE | Tuning i detailing samochodowy</title>
+<meta name="description" content="NIGHTSHIFT GARAGE – tuning, detailing i personalizacja samochodów. Twój samochód. Nasza pasja. Maksymalna moc.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23101010'/%3E%3Cpath d='M20 75 L38 25 H53 L70 75 H55 L46 49 L36 75 Z' fill='%23ff3030'/%3E%3C/svg%3E">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #101010;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        
+         header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: rgba(15, 15, 15, 0.95);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #333;
+}
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #ff3030;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }nav a {
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff3030;
+}
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            background:
+                linear-gradient(#0009, #000b),
+                url("https://images.unsplash.com/photo-1503376780353-7e6692767b70")
+               center/cover fixed;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 7vw, 75px);
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #ff3030;
+        }
+
+        .hero p {
+            color: #ddd;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            background: #ff3030;
+            color: white;
+            padding: 16px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .services {
+            padding: 70px 8%;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 35px;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1c1c1c;
+            padding: 35px 20px;
+            border-bottom: 3px solid #ff3030;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #171717;
+            color: #aaa;
+        }
+.gallery {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.car {
+    background: #1c1c1c;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+.car:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px #ff303044;
+}
+
+.car img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.car:hover img {
+    transform: scale(1.08);
+}
+.contact {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.contact-box {
+    max-width: 600px;
+    margin: auto;
+    background: #1c1c1c;
+    padding: 35px;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+.contact-box a {
+    display: inline-block;
+    margin-top: 15px;
+    background: #ff3030;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.car h3 {
+    padding: 20px;
+    color: #ff3030;
+}
+.contact-form {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 35px;
+    background: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #ddd;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    background: #101010;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #ff3030;
+}
+
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    background: #ff3030;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #cc2020;
+}
+
+#form-message {
+    margin-top: 20px;
+    color: #ff5555;
+    text-align: center;
+}
+
+.pricing {
+    padding: 80px 8%;
+    text-align: center;
+    background: #151515;
+}
+
+.pricing h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.price-card {
+    background: #202020;
+    padding: 35px 20px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.price-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff3030;
+}
+
+.price-card h3 {
+    color: #ff3030;
+    margin-bottom: 20px;
+}
+
+.price {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.price-card p {
+    color: #bbb;
+    margin-bottom: 12px;
+}
+
+        @media (max-width: 600px) {.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 5%;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 100px 5%;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .services,
+    .gallery,
+    .pricing {
+        grid-template-columns: 1fr;
+    }
+
+    .contact {
+        padding: 40px 5%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+  .reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.submit-btn {
+    background: #ff3030;
+    color: white;
+    border: 1px solid #ff3030;
+    padding: 15px 30px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    background: #d90000;
+    box-shadow: 0 0 15px rgba(255, 48, 48, 0.7);
+    transform: translateY(-3px) scale(1.03);
+}
+
+.submit-btn:active {
+    transform: scale(0.97);
+}
+nav a {
+    position: relative;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 0;
+    height: 2px;
+    background: #ff3030;
+    box-shadow: 0 0 10px #ff3030;
+    transition: width 0.3s ease;
+}
+
+nav a:hover {
+    color: #ff3030;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+button,
+.hero a,
+nav a,
+a.button {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background: #ff3030;
+    color: white;
+    box-shadow: 0 0 10px #ff3030,
+                0 0 25px #ff3030,
+                0 0 45px rgba(255, 48, 48, 0.6);
+    transform: translateY(-4px);
+}
+.hero a:hover,
+a.button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px rgba(255, 48, 48, 0.6);
+}
+
+button:active,
+.hero a:active,
+a.button:active {
+    transform: scale(0.96);
+}
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 60px 8%;
+    background: #101010;
+    text-align: center;
+}
+
+.stat h2 {
+    color: #ff3030;
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.stat p {
+    color: #ccc;
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
+}
+.reviews {
+    padding: 80px 8%;
+    background: #151515;
+    text-align: center;
+}
+
+.reviews h2 {
+    color: #ff3030;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.reviews-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.review-card {
+    background: #202020;
+    padding: 30px;
+    border: 1px solid #333;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff3030;
+    box-shadow: 0 0 20px rgba(255, 48, 48, 0.25);
+}
+
+.stars {
+    color: #ff3030;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.review-card p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.review-card h3 {
+    color: white;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .reviews-container {
+        grid-template-columns: 1fr;
+    }
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+.brands {
+    padding: 80px 8%;
+    background: #101010;
+    text-align: center;
+}
+
+.brands h2 {
+    color: #ff3030;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.brands > p {
+    color: #ccc;
+    margin-bottom: 40px;
+}
+
+.brands-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.brand-card {
+    background: #202020;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 35px 15px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+}
+
+.brand-card:hover {
+    color: #ff3030;
+    border-color: #ff3030;
+    box-shadow: 0 0 20px rgba(255, 48, 48, 0.3);
+    transform: translateY(-7px);
+}
+
+@media (max-width: 600px) {
+    .brands-container {
+        grid-template-columns: 1fr;
+    }
+}
+.faq {
+    padding: 80px 8%;
+    background: #151515;
+}
+
+.faq h2 {
+    text-align: center;
+    color: #ff3030;
+    margin-bottom: 40px;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.faq details {
+    background: #202020;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.faq summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.faq details p {
+    color: #ccc;
+    margin-top: 15px;
+}
+#theme-toggle {
+    background: transparent;
+    border: 1px solid #ff3030;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+}
+body.light-mode {
+    background: #f2f2f2;
+    color: #171717;
+}
+
+body.light-mode header {
+    background: #ffffff;
+}
+
+body.light-mode .services,
+body.light-mode .gallery,
+body.light-mode .pricing,
+body.light-mode .stats,
+body.light-mode .brands,
+body.light-mode .faq,
+body.light-mode .reviews {
+    background: #e5e5e5;
+}
+}
+
+body.light-mode .card,
+body.light-mode .brand-card,
+body.light-mode .faq details,
+body.light-mode .price-card {
+    background: #ffffff;
+    color: #171717;
+    border-color: #ccc;
+}
+
+body.light-mode p {
+    color: #444;
+}
+
+body.light-mode nav a {
+    color: #171717;
+}
+
+body.light-mode .contact {
+    background: #e5e5e5;
+}
+
+body.light-mode input,
+body.light-mode textarea,
+body.light-mode select {
+    background: #fff;
+    color: #171717;
+    border-color: #bbb;
+}
+/* POPRAWKI JASNEGO MOTYWU */
+
+body.light-mode .card,
+body.light-mode .price-card {
+    background: #ffffff !important;
+    color: #171717 !important;
+    border: 1px solid #cccccc !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+body.light-mode .card h3,
+body.light-mode .card p,
+body.light-mode .price-card h3,
+body.light-mode .price-card h4,
+body.light-mode .price-card p,
+body.light-mode .price-card li {
+    color: #222222 !important;
+}
+
+body.light-mode .price-card h3 {
+    color: #ff3030 !important;
+}
+
+body.light-mode .services h2,
+body.light-mode .pricing h2 {
+    color: #171717;
+}
+/* JASNY MOTYW – KONTAKT I MARKI */
+
+body.light-mode .contact-box,
+body.light-mode .brand-card {
+    background: #ffffff !important;
+    color: #171717 !important;
+    border: 1px solid #cccccc !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+body.light-mode .contact h2 {
+    color: #171717 !important;
+}
+
+body.light-mode .contact-box h3,
+body.light-mode .contact-box p {
+    color: #222222 !important;
+}
+
+body.light-mode .brands h2 {
+    color: #ff3030 !important;
+}
+
+body.light-mode .brands > p {
+    color: #444444 !important;
+}
+
+body.light-mode .brand-card {
+    color: #171717 !important;
+}
+
+body.light-mode .brand-card:hover {
+    color: #ff3030 !important;
+}
+/* JASNY MOTYW – FAQ I OPINIE */
+
+body.light-mode .faq details {
+    background: #fff !important;
+    color: #171717 !important;
+    border: 1px solid #ccc !important;
+}
+
+body.light-mode .faq summary {
+    color: #171717 !important;
+}
+
+body.light-mode .faq details p {
+    color: #444 !important;
+}
+
+body.light-mode .reviews {
+    background: #e5e5e5 !important;
+}
+
+body.light-mode .reviews h2 {
+    color: #171717 !important;
+}
+
+body.light-mode .review-card {
+    background: #fff !important;
+    color: #171717 !important;
+    border: 1px solid #ccc !important;
+}
+
+body.light-mode .review-card p,
+body.light-mode .review-card h3 {
+    color: #333 !important;
+}
+body.light-mode .contact {
+    background: #e5e5e5 !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+body.light-mode .gallery {
+    background: #e5e5e5 !important;
+}
+
+body.light-mode .gallery-item,
+body.light-mode .gallery-card {
+    background: #fff !important;
+    border: 1px solid #ccc !important;
+}
+
+body.light-mode .gallery-item h3,
+body.light-mode .gallery-card h3 {
+    color: #171717 !important;
+}
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    background: #ff3030;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 50%;
+    z-index: 999;
+    transition: 0.3s;
+}
+
+.back-to-top:hover {
+    background: #cc0000;
+    transform: translateY(-5px);
+}
+.main-footer {
+    background: #101010;
+    color: white;
+    padding: 50px 20px 25px;
+    text-align: center;
+    border-top: 3px solid #ff3030;
+}
+
+.footer-content h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.footer-content h2 span {
+    color: #ff3030;
+}
+
+.footer-content p {
+    color: #aaa;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ff3030;
+}
+
+.copyright {
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    font-size: 13px;
+}
+.card,
+.price-card,
+.brand-card,
+.review-card {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.card:hover,
+.price-card:hover,
+.brand-card:hover,
+.review-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(255, 48, 48, 0.2);
+}
+.logo {
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logo:hover {
+    color: #ff3030;
+    transform: scale(1.05);
+}
+
+.logo span {
+    color: #ff3030;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.car {
+    cursor: pointer;
+}
+
+.car-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.94);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.car-modal.active {
+    display: flex;
+}
+
+.modal-content {
+    width: 90%;
+    max-width: 900px;
+    text-align: center;
+    color: white;
+}
+
+.modal-content h2 {
+    color: #ff3030;
+    margin-bottom: 20px;
+}
+
+.modal-content img {
+    width: 100%;
+    max-height: 65vh;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 45px;
+    cursor: pointer;
+}
+
+.photo-viewer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.photo-viewer img {
+    width: 100%;
+    max-width: 750px;
+    height: 450px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.photo-viewer button {
+    background: #ff3030;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.photo-viewer button:hover {
+    background: #cc0000;
+}
+
+#photo-counter {
+    color: #ff3030;
+    font-weight: bold;
+    margin-top: 15px;
+}
+.gallery {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.gallery h2 {
+    color: #ff3030;
+    margin-bottom: 30px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.car {
+    cursor: pointer;
+    background: #171717;
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.car:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #ff3030;
+}
+
+.car img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.car-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, 0.95);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.car-modal.active {
+    display: flex;
+}
+
+.modal-content {
+    width: 90%;
+    max-width: 900px;
+    text-align: center;
+    color: white;
+}
+
+.modal-content h2 {
+    color: #ff3030;
+}
+
+.photo-viewer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.photo-viewer img {
+    width: 100%;
+    max-width: 750px;
+    height: 450px;
+    object-fit: contain;
+}
+
+.photo-viewer button {
+    background: #ff3030;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 45px;
+    cursor: pointer;
+}
+
+#photo-counter {
+    color: #ff3030;
+    font-weight: bold;
+}   
+.creator-credit {
+    text-align: center;
+    padding: 35px 20px;
+    background: #080808;
+    border-top: 1px solid #ff2020;
+}
+
+.creator-credit span {
+    color: #888;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.creator-credit h3 {
+    color: #ff2020;
+    font-size: 25px;
+    letter-spacing: 3px;
+    margin: 12px 0;
+    text-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+}
+
+.creator-credit p {
+    color: #666;
+    font-size: 12px;
+}
+.about {
+    padding: 90px 10%;
+    background: #151515;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.about h2 {
+    color: #ff3030;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    color: #ccc;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+</style>
+</head>
+
+<body>
+
+    <header>
+        <a href="#home" class="logo">
+    NIGHTSHIFT <span>GARAGE</span>
+</a>
+<button id="theme-toggle">☀️</button>
+        <nav>
+    <a href="#home">Start</a>
+    <a href="#services">Usługi</a>
+    <a href="#about">O nas</a>
+    <a href="#brands">Marki</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Kontakt</a>
+</nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>BUILT TO <span>PERFORM.</span></h1>
+        <p>Twój samochód. Nasza pasja. Maksymalna moc.</p>
+       <a href="#contact" class="button">UMÓW WIZYTĘ</a>
+    </section>
+
+<div id="car-modal" class="car-modal">
+    <button class="close-modal" onclick="closeGallery()">×</button>
+
+    <div class="modal-content">
+        <h2 id="modal-title"></h2>
+
+        <div class="photo-viewer">
+            <button onclick="changePhoto(-1)">❮</button>
+            <img id="modal-image" src="" alt="Zdjęcie samochodu">
+            <button onclick="changePhoto(1)">❯</button>
+        </div>
+
+        <p id="photo-counter"></p>
+        <p>REALIZACJE NIGHTSHIFT GARAGE</p>
+    </div>
+</div>
+
+    <section class="services" id="services">
+        <h2>NASZE USŁUGI</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>CHIP TUNING</h3>
+                <p>Indywidualne projekty zwiększania osiągów.</p>
+            </div>
+
+            <div class="card">
+                <h3>DETAILING</h3>
+                <p>Profesjonalna pielęgnacja samochodów.</p>
+            </div>
+
+            <div class="card">
+                <h3>STYLING</h3>
+                <p>Personalizacja wyglądu Twojego auta.</p>
+            </div>
+        </div>
+    </section>
+
+<section class="pricing">
+
+    <h2>CENNIK USŁUG</h2>
+
+    <div class="pricing-grid">
+
+        <div class="price-card">
+            <h3>CHIP TUNING</h3>
+            <div class="price">OD 499 zł</div>
+            <p>Indywidualny projekt</p>
+            <p>Diagnostyka</p>
+            <p>Optymalizacja osiągów</p>
+        </div>
+
+        <div class="price-card">
+            <h3>DETAILING</h3>
+            <div class="price">OD 299 zł</div>
+            <p>Mycie samochodu</p>
+            <p>Pielęgnacja wnętrza</p>
+            <p>Ochrona lakieru</p>
+        </div>
+
+        <div class="price-card">
+            <h3>STYLING</h3>
+            <div class="price">OD 399 zł</div>
+            <p>Personalizacja auta</p>
+            <p>Elementy wizualne</p>
+            <p>Indywidualny projekt</p>
+        </div>
+
+    </div>
+<section class="stats" id="stats">
+    <div class="stat">
+        <h2 class="counter" data-target="250">0</h2>
+        <p>Projektów</p>
+    </div>
+
+    <div class="stat">
+        <h2 class="counter" data-target="180">0</h2>
+        <p>Zadowolonych klientów</p>
+    </div>
+
+    <div class="stat">
+        <h2 class="counter" data-target="5">0</h2>
+        <p>Lat doświadczenia</p>
+    </div>
+</section>
+</section>
+<section class="about" id="about">
+    <div class="about-content">
+        
+<h2>O PROJEKCIE</h2>
+
+<p>
+    NIGHTSHIFT GARAGE to autorski projekt strony internetowej
+    inspirowany światem tuningu i motoryzacji.
+</p>
+
+<p>
+    Projekt łączy nowoczesny design, ciemną stylistykę
+    i czerwone akcenty, tworząc wyjątkowy klimat
+    inspirowany profesjonalnymi warsztatami tuningowymi.
+</p>
+
+<p>
+    Strona została zaprojektowana i zakodowana od podstaw
+    jako projekt portfolio.
+</p>
+</div>
+</section>
+
+    
+<section class="gallery">
+    <h2>NASZE REALIZACJE</h2>
+
+    <div class="gallery-grid">
+
+        <div class="car" onclick="openGallery(this)">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e" alt="BMW">
+            <h3>BMW M4</h3>
+        </div>
+
+        <div class="car" onclick="openGallery(this)">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7" alt="Chevrolet">
+            <h3>CHEVROLET CAMARO</h3>
+        </div>
+
+        <div class="car" onclick="openGallery(this)">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="Porsche">
+            <h3>PORSCHE 911</h3>
+        </div>
+
+    </div>
+</section>
+
+<div id="car-modal" class="car-modal">
+    <button class="close-modal" onclick="closeGallery()">×</button>
+    <div class="modal-content">
+        <h2 id="modal-title"></h2>
+        <img id="modal-image" src="" alt="Zdjęcie samochodu">
+        <p>Galeria realizacji NIGHTSHIFT GARAGE</p>
+    </div>
+</div>
+
+    <footer id="contact">
+       <section class="contact" id="contact">
+    <section class="contact" id="contact">
+
+    <h2>SKONTAKTUJ SIĘ Z NAMI</h2>
+
+    <p>Masz pomysł na swój samochód? Porozmawiajmy.</p>
+
+    <div class="contact-box">
+        <h3>NIGHTSHIFT GARAGE</h3>
+        <p>Twój projekt zaczyna się tutaj.</p>
+       <a href="#garageForm" class="button">NAPISZ DO NAS</a>
+    </div>
+
+</section>
+<section class="brands" id="brands">
+    <h2>SPECJALIZUJEMY SIĘ W</h2>
+    <p>Pracujemy z samochodami różnych marek.</p>
+
+    <div class="brands-container">
+        <div class="brand-card">BMW</div>
+        <div class="brand-card">MERCEDES-BENZ</div>
+        <div class="brand-card">AUDI</div>
+        <div class="brand-card">PORSCHE</div>
+        <div class="brand-card">VOLKSWAGEN</div>
+        <div class="brand-card">NISSAN</div>
+    </div>
+</section>
+<section class="faq" id="faq">
+    <h2>CZĘSTO ZADAWANE PYTANIA</h2>
+
+    <div class="faq-container">
+        <details>
+            <summary>Ile trwa chip tuning?</summary>
+            <p>Zazwyczaj od 2 do 4 godzin, zależnie od samochodu.</p>
+        </details>
+
+        <details>
+            <summary>Czy detailing usuwa wszystkie rysy?</summary>
+            <p>Nie wszystkie. Możliwości zależą od głębokości uszkodzeń lakieru.</p>
+        </details>
+
+        <details>
+            <summary>Czy muszę wcześniej umówić wizytę?</summary>
+            <p>Tak, najlepiej skontaktować się z nami i ustalić termin.</p>
+        </details>
+
+        <details>
+            <summary>Jakie samochody obsługujecie?</summary>
+            <p>Obsługujemy wiele popularnych marek samochodów.</p>
+        </details>
+    </div>
+</section>
+<section class="reviews" id="reviews">
+    <h2>OPINIE KLIENTÓW</h2>
+
+    <div class="reviews-container">
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>Świetne podejście i profesjonalna obsługa!</p>
+            <h3>Mateusz K.</h3>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>Auto po detailingu wygląda niesamowicie!</p>
+            <h3>Adrian M.</h3>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>Świetna atmosfera i indywidualne podejście.</p>
+            <h3>Patryk W.</h3>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact"> 
+
+    <h2>SKONTAKTUJ SIĘ Z NAMI</h2>
+    <p>Opowiedz nam o swoim projekcie samochodu.</p>
+
+    <form class="contact-form" id="garageForm">
+
+        <div class="form-group">
+            <label for="name">Imię i nazwisko</label>
+            <input type="text" id="name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Adres e-mail</label>
+            <input type="email" id="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="service">Wybierz usługę</label>
+            <select id="service" required>
+                <option value="">Wybierz usługę</option>
+                <option>Chip tuning</option>
+                <option>Detailing</option>
+                <option>Styling</option>
+                <option>Inne</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="car">Samochód</label>
+            <input type="text" id="car">
+        </div>
+
+        <div class="form-group">
+            <label for="message">Opisz swój projekt</label>
+            <textarea id="message" required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">
+            WYŚLIJ ZAPYTANIE
+        </button>
+
+        <p id="form-message"></p>
+
+    </form>
+</section>
+    <footer class="main-footer">
+    <div class="footer-content">
+        <h2>NIGHTSHIFT <span>GARAGE</span></h2>
+        <p>Twój samochód. Nasza pasja. Maksymalna moc.</p>
+
+        <div class="footer-links">
+            <a href="#home">Start</a>
+            <a href="#services">Usługi</a>
+            <a href="#about">O nas</a>
+            <a href="#contact">Kontakt</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 NIGHTSHIFT GARAGE. Wszelkie prawa zastrzeżone.
+        </p>
+    </div>
+</footer>
+<div class="creator-credit">
+    <span>DESIGNED & DEVELOPED BY</span>
+    <h3>KUBA POPRAWA</h3>
+    <p>Strona zaprojektowana i wykonana samodzielnie przez Kubę Poprawę.</p>
+    <p>NIGHTSHIFT GARAGE to fikcyjna marka stworzona na potrzeby projektu portfolio.</p>
+    <p>Independent Web Design Project © 2026</p>
+</div>
+
+<script>
+const sections = document.querySelectorAll("section");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.15
+});
+
+sections.forEach((section) => {
+    section.classList.add("reveal");
+    observer.observe(section);
+});
+
+const form = document.querySelector("#garageForm");
+
+if (form) {
+    form.addEventListener("submit", function(event) {
+        event.preventDefault();
+        const name = document.querySelector("#name").value;
+        document.querySelector("#form-message").textContent =
+            "Dziękujemy, " + name + "! Formularz demonstracyjny działa poprawnie.";
+        form.reset();
+    });
+}
+const counters = document.querySelectorAll(".counter");
+
+const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            const counter = entry.target;
+            const target = Number(counter.dataset.target);
+            const duration = 2000;
+            const startTime = performance.now();
+
+            function updateCounter(currentTime) {
+                const progress = Math.min((currentTime - startTime) / duration, 1);
+                const value = Math.floor(progress * target);
+
+                counter.textContent = value;
+
+                if (progress < 1) {
+                    requestAnimationFrame(updateCounter);
+                }
+            }
+
+            requestAnimationFrame(updateCounter);
+            counterObserver.unobserve(counter);
+        }
+    });
+}, {
+    threshold: 0.5
+});
+
+counters.forEach((counter) => {
+    counterObserver.observe(counter);
+});
+
+function openGallery(car) {
+    const image = car.querySelector("img");
+    const title = car.querySelector("h3");
+
+    document.getElementById("modal-image").src = image.src;
+    document.getElementById("modal-title").textContent = title.textContent;
+
+    document.getElementById("car-modal").classList.add("active");
+}
+
+function closeGallery() {
+    document.getElementById("car-modal").classList.remove("active");
+}
+function closeGallery() {
+    document.getElementById("car-modal").classList.remove("active");
+}
+</script>
+
+<script>
+const themeButton = document.getElementById("theme-toggle");
+
+// Wczytanie zapisanego motywu
+const savedTheme = localStorage.getItem("garage-theme");
+
+if (savedTheme === "light") {
+    document.body.classList.add("light-mode");
+}
+
+// Ustawienie ikonki
+themeButton.textContent =
+    document.body.classList.contains("light-mode") ? "🌙" : "☀️";
+
+// Zmiana motywu
+themeButton.addEventListener("click", () => {
+    document.body.classList.toggle("light-mode");
+
+    const isLight = document.body.classList.contains("light-mode");
+
+    themeButton.textContent = isLight ? "🌙" : "☀️";
+
+    localStorage.setItem("garage-theme", isLight ? "light" : "dark");
+});
+</script>
+<a href="#home" class="back-to-top">↑</a>
+<section class="gallery" id="gallery">
+    <h2>NASZE REALIZACJE</h2>
+
+    <div class="gallery-grid">
+        <div class="car" onclick="openGallery('BMW M4')">
+            <img src="zdjecia/bmw1.jpg" alt="BMW M4">
+            <h3>BMW M4</h3>
+        </div>
+
+        <div class="car" onclick="openGallery('CHEVROLET CAMARO')">
+            <img src="zdjecia/camaro1.jpg" alt="Chevrolet Camaro">
+            <h3>CHEVROLET CAMARO</h3>
+        </div>
+
+        <div class="car" onclick="openGallery('PORSCHE 911')">
+            <img src="zdjecia/porsche1.jpg" alt="Porsche 911">
+            <h3>PORSCHE 911</h3>
+        </div>
+    </div>
+</section>
+<div id="car-modal" class="car-modal">
+    <button class="close-modal" onclick="closeGallery()">×</button>
+
+    <div class="modal-content">
+        <h2 id="modal-title"></h2>
+
+        <div class="photo-viewer">
+            <button onclick="changePhoto(-1)">❮</button>
+            <img id="modal-image" src="" alt="Zdjęcie samochodu">
+            <button onclick="changePhoto(1)">❯</button>
+        </div>
+
+        <p id="photo-counter"></p>
+        <p>REALIZACJE NIGHTSHIFT GARAGE</p>
+    </div>
+</div>
+<script>
+let currentPhotos = [];
+let currentPhoto = 0;
+
+const carPhotos = {
+    "BMW M4": [
+        "zdj/bmw1.jpg.jpg",
+        "zdj/bmw2.jpg.jpg",
+        "zdj/bmw3.jpg.jpg"
+    ],
+    "CHEVROLET CAMARO": [
+        "zdj/camaro1.jpg.jpg",
+        "zdj/camaro2.jpg.jpg",
+        "zdj/camaro3.jpg.jpg"
+    ],
+    "PORSCHE 911": [
+        "zdj/porsche1.jpg.jpg",
+        "zdj/porsche2.jpg.jpg",
+        "zdj/porsche3.jpg.jpg"
+    ]
+};
+
+function openGallery(carName) {
+    if (typeof carName !== "string") {
+        carName = carName.querySelector("h3").textContent;
+    }
+
+    currentPhotos = carPhotos[carName];
+
+    if (!currentPhotos) {
+        alert("Nie znaleziono zdjęć dla: " + carName);
+        return;
+    }
+
+    currentPhoto = 0;
+
+    document.getElementById("modal-title").textContent = carName;
+    showPhoto();
+    document.getElementById("car-modal").classList.add("active");
+}
+
+function showPhoto() {
+    document.getElementById("modal-image").src = currentPhotos[currentPhoto];
+    document.getElementById("photo-counter").textContent =
+        (currentPhoto + 1) + " / " + currentPhotos.length;
+}
+
+function changePhoto(direction) {
+    currentPhoto += direction;
+
+    if (currentPhoto < 0) currentPhoto = currentPhotos.length - 1;
+    if (currentPhoto >= currentPhotos.length) currentPhoto = 0;
+
+    showPhoto();
+}
+
+function closeGallery() {
+    document.getElementById("car-modal").classList.remove("active");
+}
+</script>
+</body>
+</html>
